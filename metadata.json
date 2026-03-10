@@ -1,0 +1,5 @@
+{
+  "name": "SkillSwap - Futuristic 3D Skill Exchange",
+  "description": "A futuristic 3D platform for exchanging skills without money, featuring immersive Three.js visualizations and smooth Framer Motion animations.",
+  "requestFramePermissions": []
+}
